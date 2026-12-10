@@ -1,3 +1,13 @@
 node_modules/
 target/
 .idea/
+*.dmp
+*.docx
+*.vsdx
+parking.sql
+parking.dmp
+vangog_951_lol
+backend/target/
+frontend/vue-project/node_modules/
+.vscode/
+~.docx
