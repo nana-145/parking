@@ -10,6 +10,6 @@
 
 <script setup>
 defineProps({
-  columns: { type: Array, required: true }, // [{ key, title, right? }]
+  columns: { type: Array, required: true },
 })
 </script>
