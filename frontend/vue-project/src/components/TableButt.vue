@@ -6,7 +6,7 @@
 
 <script setup>
 defineProps({
-  kind: { type: String, default: 'btn-primary' }, // btn-primary / btn-danger
+  kind: { type: String, default: 'btn-primary' },
   title: { type: String, default: '' },
 })
 defineEmits(['click'])
